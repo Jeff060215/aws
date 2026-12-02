@@ -43,3 +43,5 @@ lab 5
 <img width="1426" height="842" alt="image" src="https://github.com/user-attachments/assets/b89445df-fd20-4cf1-992e-df8224158b2b" />
 完成 Module 6 Knowledge Check
 <img width="1460" height="761" alt="image" src="https://github.com/user-attachments/assets/60a661f7-dec2-4d15-ba5e-862ed4464f39" />
+lab 6
+<img width="1126" height="731" alt="image" src="https://github.com/user-attachments/assets/ba931a56-92df-4315-8278-083599a4d099" />
